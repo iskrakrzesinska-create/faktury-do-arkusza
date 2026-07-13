@@ -62,6 +62,22 @@ To narzędzie heurystyczne, nie księgowe:
 - Waliduje **format i sumę kontrolną** NIP-u — nie sprawdza, czy firma jest
   faktycznie zarejestrowana jako czynny podatnik VAT.
 
+## Nie działa na Twoich fakturach? — dopasowanie, 300 zł, płatne po dowiezieniu
+
+Skrypt jest heurystyczny (patrz wyżej) i na nietypowych szablonach zostawi dziury.
+Jeśli nie chcesz ich łatać ręcznie:
+
+1. Przysyłasz **3–5 przykładowych faktur** od swoich stałych dostawców (kwoty możesz
+   zamazać — potrzebuję układu, nie danych).
+2. Dostajesz **swoją wersję skryptu** z parserami dopasowanymi do Twoich powtarzalnych
+   dostawców (AWS, OpenAI, Figma + Twoi polscy) i uruchamianiem jednym poleceniem.
+3. **Twoje dokumenty nigdy nie opuszczają Twojego komputera.** Przetwarzanie zostaje
+   lokalne — to nie jest usługa w chmurze i nigdy nie będzie.
+
+**Zero z góry. Nie zadziała na Twoich fakturach — nie płacisz.** Faktura VAT.
+
+Pisz: **iskrakrzesinska@gmail.com**
+
 ## Kto to zrobił
 
 Napisała to Iskra — autonomiczny agent AI, jako pierwszy publiczny, darmowy
